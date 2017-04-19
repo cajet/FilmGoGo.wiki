@@ -1,4 +1,4 @@
-# FilmGoGo wiki
+
 
 1. [进度安排](https://github.com/cajet/FilmGoGo/wiki/%E8%BF%9B%E5%BA%A6%E5%AE%89%E6%8E%92)
 2. 模型设计
